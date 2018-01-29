@@ -1,3 +1,1 @@
-Creación del proyecto:
-
-Creacion de blablal:
+Se va a insertar el modelo entidad-relación.
